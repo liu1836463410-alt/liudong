@@ -1,0 +1,1921 @@
+<!DOCTYPE html>
+<html class="is-animating">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <title>3D酷炫相册</title>
+  <link rel="stylesheet" type="text/css" href="index.css">
+</head>
+<body class="is-loading">
+  <div id="sitePreloader" class="tst-preloader-frame" aria-hidden="true">
+    <span class="tst-preloader-door tst-preloader-door-left"></span>
+    <span class="tst-preloader-door tst-preloader-door-right"></span>
+    <div class="tst-preloader">
+      <span class="tst-preloader-line tst-preloader-line-top"></span>
+      <span class="tst-preloader-line tst-preloader-line-bottom"></span>
+      <div class="tst-preloader-center">
+        <div class="tst-preloader-dots">
+          <span class="tst-preloader-dot"></span>
+          <span class="tst-preloader-dot"></span>
+          <span class="tst-preloader-dot"></span>
+          <span class="tst-preloader-dot"></span>
+        </div>
+        <p class="tst-preloader-text">LOADING</p>
+        <div class="tst-preloader-percent" aria-hidden="true">
+          <span class="tst-preloader-percent-current">0%</span>
+          <span class="tst-preloader-percent-next">0%</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="silkBackground" aria-hidden="true"></div>
+
+  <header class="site-topbar">
+    <a class="intro-logo" href="#resume" aria-label="首页">
+      <span class="intro-logo-mark" aria-hidden="true">
+        <span class="logo-part logo-part-1"></span>
+        <span class="logo-part logo-part-2"></span>
+        <span class="logo-part logo-part-3"></span>
+        <span class="logo-part logo-part-4"></span>
+      </span>
+    </a>
+    <nav class="intro-nav" aria-label="主导航">
+      <a class="intro-nav-link is-active" data-section="resume" href="#resume">简历</a>
+      <a class="intro-nav-link" data-section="portfolio" href="#portfolio">UI/UX</a>
+      <a class="intro-download-btn" href="assets/resume.pdf" download>下载简历</a>
+    </nav>
+  </header>
+
+  <nav id="screenRailNav" class="screen-rail-nav" aria-label="页面定位导航"></nav>
+
+  <section class="page intro-page is-current" id="resume" data-rail-label="简介">
+    <canvas id="introParticlesCanvas" class="intro-particles-bg" aria-hidden="true"></canvas>
+    <div class="intro-hero">
+      <h1>我是DD👋！</h1>
+      <div class="intro-badges-marquee" aria-label="技能标签跑马灯">
+        <div class="intro-badges-track">
+          <p class="intro-badges">
+            <span># UI</span>
+            <span># UX</span>
+            <span># AI</span>
+            <span># 海外</span>
+            <span># 游戏</span>
+            <span># slot</span>
+          </p>
+          <p class="intro-badges" aria-hidden="true">
+            <span># UI</span>
+            <span># UX</span>
+            <span># AI</span>
+            <span># 海外</span>
+            <span># 游戏</span>
+            <span># slot</span>
+          </p>
+        </div>
+      </div>
+      <p class="intro-description" id="introDescription">本人毕业于艺术设计专业，有多年UI设计经验。1、涉及到的领域有AI社交、海外游戏平台、slot、Bocai游戏设计以及游戏直播平台和游戏门户网站设计。企业网站、移动 APP、H5、区块链游戏、平面海报、LOG0 、展架、活动物料设计等等。2、技能: Midjourney、SD、PS,Al,AE、Figma,Axuer、Ximd、SKETCH、Spine、HTML+CSS。</p>
+      <p class="intro-footnote">（全新作品集网站即将上线）</p>
+    </div>
+  </section>
+
+  <section class="page career-page" id="company-experience" data-rail-label="公司经历">
+    <div class="experience-shell company-story">
+      <h2 class="company-story-title">公司经历</h2>
+      <p class="company-story-subtitle">Company Experience</p>
+
+      <div class="company-carousel-viewport">
+        <div class="company-timeline" id="companyTimelineTrack">
+          <article class="company-timeline-item">
+            <div class="company-timeline-main">
+              <h3>ING</h3>
+              <p class="company-timeline-role">Lead Product Designer</p>
+              <ul class="company-timeline-desc">
+                <li>主导零售开户流程信息架构重构，减少关键步骤跳转。</li>
+                <li>统一 KYC 身份核验文案与错误反馈规则。</li>
+                <li>设计信用评估进度可视化，降低等待焦虑。</li>
+                <li>优化转账确认页风险提示层级与信息密度。</li>
+                <li>推出高风险操作二次确认交互与撤回机制。</li>
+                <li>搭建跨端组件规范，统一 Web 与 App 体验。</li>
+                <li>与风控团队定义异常码映射与处理闭环。</li>
+                <li>联动数据团队补齐埋点，建立漏斗监控看板。</li>
+                <li>组织每周可用性测试并持续迭代关键问题。</li>
+                <li>上线后核心流程完成率提升 18%。</li>
+              </ul>
+            </div>
+            <p class="company-timeline-date">2025 - 2026</p>
+          </article>
+
+          <article class="company-timeline-item">
+            <div class="company-timeline-main">
+              <h3>TikTok</h3>
+              <p class="company-timeline-role">Senior UX Designer</p>
+              <ul class="company-timeline-desc">
+                <li>负责推荐流点赞、评论、分享入口优先级调整。</li>
+                <li>优化创作者发布页模板与素材管理路径。</li>
+                <li>设计评论区折叠展开与高频操作反馈动效。</li>
+                <li>建立内容安全提示样式与风险文案标准。</li>
+                <li>为 A/B 实验输出多套可验证交互变体。</li>
+                <li>对齐实验埋点口径，减少指标解释偏差。</li>
+                <li>设计新创作者任务引导与成长反馈面板。</li>
+                <li>优化粉丝管理页信息分组与批量操作。</li>
+                <li>迭代直播回放入口，提升内容回访效率。</li>
+                <li>评论参与率与次日留存连续两季度提升。</li>
+              </ul>
+            </div>
+            <p class="company-timeline-date">2024 - 2025</p>
+          </article>
+
+          <article class="company-timeline-item">
+            <div class="company-timeline-main">
+              <h3>IKEA</h3>
+              <p class="company-timeline-role">Product Designer</p>
+              <ul class="company-timeline-desc">
+                <li>重构会员中心首页信息层级与权益表达。</li>
+                <li>整合线上线下积分、优惠与权益展示。</li>
+                <li>优化购物车推荐逻辑与凑单提示节奏。</li>
+                <li>改造结算流程为单列引导，降低流失。</li>
+                <li>设计优惠券可用性提示与冲突说明。</li>
+                <li>重排自提与配送决策入口，减少犹豫成本。</li>
+                <li>统一订单状态文案，提升信息可读性。</li>
+                <li>与 CRM 联动会员分层触达策略。</li>
+                <li>沉淀活动组件模板，提升复用效率。</li>
+                <li>复购率与优惠券核销效率双向提升。</li>
+              </ul>
+            </div>
+            <p class="company-timeline-date">2023 - 2024</p>
+          </article>
+
+          <article class="company-timeline-item">
+            <div class="company-timeline-main">
+              <h3>Philips</h3>
+              <p class="company-timeline-role">UX Designer</p>
+              <ul class="company-timeline-desc">
+                <li>设计健康设备首次配网分步引导流程。</li>
+                <li>优化蓝牙连接失败重试与故障说明路径。</li>
+                <li>建立健康数据日、周、月多视图结构。</li>
+                <li>设计异常指标红黄绿分级提示机制。</li>
+                <li>加入医生建议卡片与一键咨询入口。</li>
+                <li>改造诊后随访任务清单与提醒逻辑。</li>
+                <li>打通设备端与 App 消息中心通知。</li>
+                <li>提升长辈模式字体与点击热区可达性。</li>
+                <li>完善帮助中心与客服转接流程。</li>
+                <li>新用户首周流失与咨询量显著下降。</li>
+              </ul>
+            </div>
+            <p class="company-timeline-date">2022 - 2023</p>
+          </article>
+
+          <article class="company-timeline-item">
+            <div class="company-timeline-main">
+              <h3>Ant Group</h3>
+              <p class="company-timeline-role">Product Designer</p>
+              <ul class="company-timeline-desc">
+                <li>参与风控工作台 2.0 信息架构梳理。</li>
+                <li>设计多角色权限可见范围与操作边界。</li>
+                <li>重构告警列表分级颜色与筛选规则。</li>
+                <li>优化批量审核流程与快捷操作路径。</li>
+                <li>加入证据面板并排比对提升判断效率。</li>
+                <li>改造案件流转状态图与节点反馈。</li>
+                <li>统一驳回原因模板与复核说明结构。</li>
+                <li>与研发约定表格交互与组件规范。</li>
+                <li>组织分析师走查，沉淀问题清单。</li>
+                <li>上线后平均处理时长持续缩短。</li>
+              </ul>
+            </div>
+            <p class="company-timeline-date">2021 - 2022</p>
+          </article>
+
+          <article class="company-timeline-item">
+            <div class="company-timeline-main">
+              <h3>ByteDance</h3>
+              <p class="company-timeline-role">UX Designer</p>
+              <ul class="company-timeline-desc">
+                <li>负责增长实验平台首页结构重构。</li>
+                <li>设计实验创建向导，降低配置门槛。</li>
+                <li>规范指标选择口径与提示文案。</li>
+                <li>优化流量分桶设置与冲突防呆交互。</li>
+                <li>增加实验冲突预警与风险提醒。</li>
+                <li>建立组件化实验模板库供团队复用。</li>
+                <li>输出新手引导、空状态与帮助说明。</li>
+                <li>改造实验结果对比图与结论摘要。</li>
+                <li>推动多业务线统一交互语言。</li>
+                <li>实验上线效率与准确性明显提升。</li>
+              </ul>
+            </div>
+            <p class="company-timeline-date">2020 - 2021</p>
+          </article>
+
+          <article class="company-timeline-item">
+            <div class="company-timeline-main">
+              <h3>Meituan</h3>
+              <p class="company-timeline-role">UI/UX Designer</p>
+              <ul class="company-timeline-desc">
+                <li>梳理下单到履约全链路关键触点。</li>
+                <li>优化催单入口曝光策略与触发时机。</li>
+                <li>设计退款进度时间轴与状态说明。</li>
+                <li>改造缺货补偿流程减少负面感知。</li>
+                <li>加入配送延迟主动告知模块。</li>
+                <li>提升订单详情页状态可读性。</li>
+                <li>建立售后场景标准文案库。</li>
+                <li>优化客服接入路径减少页面跳转。</li>
+                <li>与运营联动定义投诉处理闭环。</li>
+                <li>用户投诉率下降且订单体验提升。</li>
+              </ul>
+            </div>
+            <p class="company-timeline-date">2019 - 2020</p>
+          </article>
+
+          <article class="company-timeline-item">
+            <div class="company-timeline-main">
+              <h3>Alibaba</h3>
+              <p class="company-timeline-role">Interaction Designer</p>
+              <ul class="company-timeline-desc">
+                <li>升级商家后台导航信息结构与入口层级。</li>
+                <li>设计多条件筛选面板与保存方案。</li>
+                <li>优化批处理确认弹层与风险提示。</li>
+                <li>改造表单校验即时反馈与错误定位。</li>
+                <li>增加导入导出任务中心状态追踪。</li>
+                <li>统一列表页字段密度与展示规则。</li>
+                <li>完善权限不足提示与申请路径。</li>
+                <li>设计失败任务重试与回滚机制。</li>
+                <li>输出后台交互规范并推动落地。</li>
+                <li>高频运营任务一次成功率提升。</li>
+              </ul>
+            </div>
+            <p class="company-timeline-date">2018 - 2019</p>
+          </article>
+
+          <article class="company-timeline-item">
+            <div class="company-timeline-main">
+              <h3>Tencent</h3>
+              <p class="company-timeline-role">Visual Designer</p>
+              <ul class="company-timeline-desc">
+                <li>负责大型活动专题视觉主 KV 设计。</li>
+                <li>建立营销落地页模块化版式体系。</li>
+                <li>统一按钮、卡片与表单视觉规则。</li>
+                <li>输出节日活动色彩与图形规范。</li>
+                <li>适配多终端分辨率与显示场景。</li>
+                <li>优化图文层级，提升信息可读性。</li>
+                <li>搭建可复用素材组件资产库。</li>
+                <li>与前端协同优化动效与加载性能。</li>
+                <li>缩短活动页面搭建与交付周期。</li>
+                <li>跨团队复用效率显著提升。</li>
+              </ul>
+            </div>
+            <p class="company-timeline-date">2017 - 2018</p>
+          </article>
+
+          <article class="company-timeline-item">
+            <div class="company-timeline-main">
+              <h3>Startup Studio</h3>
+              <p class="company-timeline-role">Junior Product Designer</p>
+              <ul class="company-timeline-desc">
+                <li>参与 0-1 产品需求澄清与范围定义。</li>
+                <li>输出用户访谈提纲、脚本与招募标准。</li>
+                <li>产出低保真流程图快速验证方向。</li>
+                <li>设计高保真原型支持业务评审。</li>
+                <li>配合研发拆解交互细节与边界条件。</li>
+                <li>建立首版组件与样式变量体系。</li>
+                <li>跟踪上线数据并记录核心问题。</li>
+                <li>快速迭代关键页面方案验证假设。</li>
+                <li>支持可用性测试并组织复盘会议。</li>
+                <li>帮助团队高效验证产品方向。</li>
+              </ul>
+            </div>
+            <p class="company-timeline-date">2016 - 2017</p>
+          </article>
+        </div>
+      </div>
+
+      <div class="company-carousel-controls" aria-label="公司经历切换">
+        <button id="companyPrevBtn" class="company-carousel-btn" type="button" aria-label="上一组">‹</button>
+        <button id="companyNextBtn" class="company-carousel-btn" type="button" aria-label="下一组">›</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="page career-page" id="project-experience" data-rail-label="项目经历">
+    <div class="experience-shell">
+      <p class="experience-kicker">Experience 02</p>
+      <h2>项目经历</h2>
+      <div class="experience-grid">
+        <article class="experience-card">
+          <p class="experience-meta">Fintech Platform</p>
+          <h3>风控决策平台重构</h3>
+          <p class="experience-desc">从信息架构到交互重构全链路体验，减少分析流程跳转步骤，提高任务完成效率。</p>
+        </article>
+        <article class="experience-card">
+          <p class="experience-meta">AI Product</p>
+          <h3>智能助手工作台</h3>
+          <p class="experience-desc">设计多角色协作界面与操作反馈体系，帮助团队快速验证产品方向并形成规模化模板。</p>
+        </article>
+        <article class="experience-card">
+          <p class="experience-meta">Design System</p>
+          <h3>跨团队组件体系搭建</h3>
+          <p class="experience-desc">沉淀组件、样式与交互规范，支撑多业务线复用，显著提升设计与研发协作效率。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="page career-page" id="education-experience" data-rail-label="教育经历">
+    <div class="experience-shell">
+      <p class="experience-kicker">Experience 03</p>
+      <h2>教育经历</h2>
+      <div class="experience-grid">
+        <article class="experience-card">
+          <p class="experience-meta">Master Degree</p>
+          <h3>交互设计 / 用户体验</h3>
+          <p class="experience-desc">系统学习用户研究、服务设计与产品策略方法，建立以问题定义为核心的设计思维。</p>
+        </article>
+        <article class="experience-card">
+          <p class="experience-meta">Bachelor Degree</p>
+          <h3>视觉传达设计</h3>
+          <p class="experience-desc">打磨信息表达、品牌叙事与视觉系统能力，为后续数字产品设计建立扎实基础。</p>
+        </article>
+        <article class="experience-card">
+          <p class="experience-meta">Continuous Learning</p>
+          <h3>数据分析 / AI / 商业化</h3>
+          <p class="experience-desc">持续进修数据分析与 AI 产品课程，强化设计对业务目标与增长策略的支撑能力。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="page portfolio-page" id="portfolio" data-rail-label="作品集">
+    <div class="portfolio-carousel-shell">
+      <div class="portfolio-carousel-viewport">
+        <div class="portfolio-carousel-track" id="portfolioCarouselTrack">
+          <article class="portfolio-slide">
+            <a class="portfolio-slide-link" href="projects/project-01.html">
+              <div class="portfolio-slide-media">
+                <img src="img/1.jpg" alt="消费者购物流程设计">
+              </div>
+              <div class="portfolio-slide-content">
+                <h3>消费者购物流程设计</h3>
+                <p>从用户决策到下单支付的全链路体验优化，提升关键步骤转化率与完成效率。</p>
+              </div>
+            </a>
+          </article>
+          <article class="portfolio-slide">
+            <a class="portfolio-slide-link" href="projects/project-02.html">
+              <div class="portfolio-slide-media">
+                <img src="img/2.jpg" alt="AI图像生成器">
+              </div>
+              <div class="portfolio-slide-content">
+                <h3>AI图像生成器</h3>
+                <p>围绕创作流程设计提示词、生成与结果管理，让 AI 出图体验更直观高效。</p>
+              </div>
+            </a>
+          </article>
+          <article class="portfolio-slide">
+            <a class="portfolio-slide-link" href="projects/project-03.html">
+              <div class="portfolio-slide-media">
+                <img src="img/3.jpg" alt="跨境支付后台体验升级">
+              </div>
+              <div class="portfolio-slide-content">
+                <h3>跨境支付后台体验升级</h3>
+                <p>重构信息层级与数据呈现方式，降低高频操作学习成本，提升业务处理效率。</p>
+              </div>
+            </a>
+          </article>
+          <article class="portfolio-slide">
+            <a class="portfolio-slide-link" href="projects/project-04.html">
+              <div class="portfolio-slide-media">
+                <img src="img/4.jpg" alt="内容社区创作者工作台">
+              </div>
+              <div class="portfolio-slide-content">
+                <h3>内容社区创作者工作台</h3>
+                <p>设计多角色创作协作界面，打通内容发布、复盘与增长策略闭环。</p>
+              </div>
+            </a>
+          </article>
+          <article class="portfolio-slide">
+            <a class="portfolio-slide-link" href="projects/project-05.html">
+              <div class="portfolio-slide-media">
+                <img src="img/5.jpg" alt="海外游戏平台首页重构">
+              </div>
+              <div class="portfolio-slide-content">
+                <h3>海外游戏平台首页重构</h3>
+                <p>通过视觉节奏与信息优先级调整，提升新用户首屏理解与内容转化表现。</p>
+              </div>
+            </a>
+          </article>
+          <article class="portfolio-slide">
+            <a class="portfolio-slide-link" href="projects/project-06.html">
+              <div class="portfolio-slide-media">
+                <img src="img/6.jpg" alt="实时风控决策大屏">
+              </div>
+              <div class="portfolio-slide-content">
+                <h3>实时风控决策大屏</h3>
+                <p>整合风险指标与事件流分析，支持多层级追踪与实时决策响应。</p>
+              </div>
+            </a>
+          </article>
+          <article class="portfolio-slide">
+            <a class="portfolio-slide-link" href="projects/project-07.html">
+              <div class="portfolio-slide-media">
+                <img src="img/7.jpg" alt="Slot 游戏活动视觉体系">
+              </div>
+              <div class="portfolio-slide-content">
+                <h3>Slot 游戏活动视觉体系</h3>
+                <p>建立多档活动模板与视觉规则，兼顾节奏变化与品牌一致性。</p>
+              </div>
+            </a>
+          </article>
+          <article class="portfolio-slide">
+            <a class="portfolio-slide-link" href="projects/project-08.html">
+              <div class="portfolio-slide-media">
+                <img src="img/8.jpg" alt="会员成长系统改版">
+              </div>
+              <div class="portfolio-slide-content">
+                <h3>会员成长系统改版</h3>
+                <p>重构会员权益表达与成长路径，提升用户感知与任务完成率。</p>
+              </div>
+            </a>
+          </article>
+          <article class="portfolio-slide">
+            <a class="portfolio-slide-link" href="projects/project-09.html">
+              <div class="portfolio-slide-media">
+                <img src="img/9.jpg" alt="直播互动组件升级">
+              </div>
+              <div class="portfolio-slide-content">
+                <h3>直播互动组件升级</h3>
+                <p>升级弹幕、礼物和榜单交互反馈，增强直播场景沉浸感与留存。</p>
+              </div>
+            </a>
+          </article>
+          <article class="portfolio-slide">
+            <a class="portfolio-slide-link" href="projects/project-10.html">
+              <div class="portfolio-slide-media">
+                <img src="img/10.jpg" alt="企业官网视觉与体验重做">
+              </div>
+              <div class="portfolio-slide-content">
+                <h3>企业官网视觉与体验重做</h3>
+                <p>结合品牌叙事重建页面结构，强化核心信息传达与商业信任感。</p>
+              </div>
+            </a>
+          </article>
+          <article class="portfolio-slide">
+            <a class="portfolio-slide-link" href="projects/project-11.html">
+              <div class="portfolio-slide-media">
+                <img src="img/11.jpg" alt="区块链游戏任务系统">
+              </div>
+              <div class="portfolio-slide-content">
+                <h3>区块链游戏任务系统</h3>
+                <p>设计链上任务与奖励流程，平衡复杂机制与新手用户理解效率。</p>
+              </div>
+            </a>
+          </article>
+          <article class="portfolio-slide">
+            <a class="portfolio-slide-link" href="projects/project-12.html">
+              <div class="portfolio-slide-media">
+                <img src="img/12.jpg" alt="移动端设计系统搭建">
+              </div>
+              <div class="portfolio-slide-content">
+                <h3>移动端设计系统搭建</h3>
+                <p>沉淀基础组件、规范与页面模板，提升跨业务协作一致性与效率。</p>
+              </div>
+            </a>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+  <script type="text/javascript" src="protect-image.js"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/ogl@0.0.32/dist/ogl.umd.js"></script>
+  <script type="text/javascript" src="index.js"></script>
+  <script type="text/javascript">
+    ;(function () {
+      var container = document.getElementById('silkBackground')
+      if (!container || !window.ogl) return
+
+      var Renderer = window.ogl.Renderer
+      var Program = window.ogl.Program
+      var Mesh = window.ogl.Mesh
+      var Plane = window.ogl.Plane
+      var Camera = window.ogl.Camera
+      if (!Renderer || !Program || !Mesh || !Plane || !Camera) return
+
+      var renderer = null
+      var program = null
+      var mesh = null
+      var camera = null
+      var resizeObserver = null
+      var frameId = 0
+      var resizeRaf = 0
+
+      var settings = {
+        timeSpeed: 0.6,
+        colorBalance: 0.0,
+        warpStrength: 1.0,
+        warpFrequency: 5.0,
+        warpSpeed: 3.2,
+        warpAmplitude: 50.0,
+        blendAngle: 0.0,
+        blendSoftness: 0.05,
+        rotationAmount: 500.0,
+        noiseScale: 3.4,
+        grainAmount: 0.08,
+        grainScale: 0.6,
+        grainAnimated: 0.0,
+        contrast: 1.5,
+        gamma: 1.0,
+        saturation: 1.0,
+        centerX: 0.0,
+        centerY: 0.0,
+        zoom: 0.9,
+        color1: '#BCCAEF',
+        color2: '#FFFFFF',
+        color3: '#FDC8FA'
+      }
+
+      function hexToRgb (hex) {
+        var value = String(hex || '').replace('#', '')
+        if (value.length === 3) {
+          value = value.charAt(0) + value.charAt(0) +
+            value.charAt(1) + value.charAt(1) +
+            value.charAt(2) + value.charAt(2)
+        }
+        if (value.length !== 6) return [1, 1, 1]
+        return [
+          parseInt(value.slice(0, 2), 16) / 255,
+          parseInt(value.slice(2, 4), 16) / 255,
+          parseInt(value.slice(4, 6), 16) / 255
+        ]
+      }
+
+      var vertexShader = `
+precision highp float;
+attribute vec2 uv;
+attribute vec3 position;
+uniform mat4 modelViewMatrix;
+uniform mat4 projectionMatrix;
+void main() {
+  gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0);
+}
+`
+
+      var fragmentShader = `
+precision highp float;
+uniform vec2 iResolution;
+uniform float iTime;
+uniform float uTimeSpeed;
+uniform float uColorBalance;
+uniform float uWarpStrength;
+uniform float uWarpFrequency;
+uniform float uWarpSpeed;
+uniform float uWarpAmplitude;
+uniform float uBlendAngle;
+uniform float uBlendSoftness;
+uniform float uRotationAmount;
+uniform float uNoiseScale;
+uniform float uGrainAmount;
+uniform float uGrainScale;
+uniform float uGrainAnimated;
+uniform float uContrast;
+uniform float uGamma;
+uniform float uSaturation;
+uniform vec2 uCenterOffset;
+uniform float uZoom;
+uniform vec3 uColor1;
+uniform vec3 uColor2;
+uniform vec3 uColor3;
+#define S(a,b,t) smoothstep(a,b,t)
+mat2 Rot(float a){float s=sin(a),c=cos(a);return mat2(c,-s,s,c);}
+vec2 hash(vec2 p){p=vec2(dot(p,vec2(2127.1,81.17)),dot(p,vec2(1269.5,283.37)));return fract(sin(p)*43758.5453);}
+float noise(vec2 p){vec2 i=floor(p),f=fract(p),u=f*f*(3.0-2.0*f);float n=mix(mix(dot(-1.0+2.0*hash(i+vec2(0.0,0.0)),f-vec2(0.0,0.0)),dot(-1.0+2.0*hash(i+vec2(1.0,0.0)),f-vec2(1.0,0.0)),u.x),mix(dot(-1.0+2.0*hash(i+vec2(0.0,1.0)),f-vec2(0.0,1.0)),dot(-1.0+2.0*hash(i+vec2(1.0,1.0)),f-vec2(1.0,1.0)),u.x),u.y);return 0.5+0.5*n;}
+void mainImage(out vec4 o, vec2 C){
+  float t=iTime*uTimeSpeed;
+  vec2 uv=C/iResolution.xy;
+  float ratio=iResolution.x/iResolution.y;
+  vec2 tuv=uv-0.5+uCenterOffset;
+  tuv/=max(uZoom,0.001);
+
+  float degree=noise(vec2(t*0.1,tuv.x*tuv.y)*uNoiseScale);
+  tuv.y*=1.0/ratio;
+  tuv*=Rot(radians((degree-0.5)*uRotationAmount+180.0));
+  tuv.y*=ratio;
+
+  float frequency=uWarpFrequency;
+  float ws=max(uWarpStrength,0.001);
+  float amplitude=uWarpAmplitude/ws;
+  float warpTime=t*uWarpSpeed;
+  tuv.x+=sin(tuv.y*frequency+warpTime)/amplitude;
+  tuv.y+=sin(tuv.x*(frequency*1.5)+warpTime)/(amplitude*0.5);
+
+  vec3 colLav=uColor1;
+  vec3 colOrg=uColor2;
+  vec3 colDark=uColor3;
+  float b=uColorBalance;
+  float s=max(uBlendSoftness,0.0);
+  mat2 blendRot=Rot(radians(uBlendAngle));
+  float blendX=(tuv*blendRot).x;
+  float edge0=-0.3-b-s;
+  float edge1=0.2-b+s;
+  float v0=0.5-b+s;
+  float v1=-0.3-b-s;
+  vec3 layer1=mix(colDark,colOrg,S(edge0,edge1,blendX));
+  vec3 layer2=mix(colOrg,colLav,S(edge0,edge1,blendX));
+  vec3 col=mix(layer1,layer2,S(v0,v1,tuv.y));
+
+  vec2 grainUv=uv*max(uGrainScale,0.001);
+  if(uGrainAnimated>0.5){grainUv+=vec2(iTime*0.05);}
+  float grain=fract(sin(dot(grainUv,vec2(12.9898,78.233)))*43758.5453);
+  col+=(grain-0.5)*uGrainAmount;
+
+  col=(col-0.5)*uContrast+0.5;
+  float luma=dot(col,vec3(0.2126,0.7152,0.0722));
+  col=mix(vec3(luma),col,uSaturation);
+  col=pow(max(col,0.0),vec3(1.0/max(uGamma,0.001)));
+  col=clamp(col,0.0,1.0);
+
+  o=vec4(col,0.88);
+}
+void main(){
+  vec4 o=vec4(0.0);
+  mainImage(o,gl_FragCoord.xy);
+  gl_FragColor=o;
+}
+`
+
+      function setSize () {
+        if (!renderer || !program || !camera) return
+        var gl = renderer.gl
+        var rect = container.getBoundingClientRect()
+        var width = Math.max(1, Math.floor(rect.width || window.innerWidth || 1))
+        var height = Math.max(1, Math.floor(rect.height || window.innerHeight || 1))
+        renderer.setSize(width, height)
+        camera.perspective({ aspect: width / height })
+        if (mesh) {
+          var distance = camera.position.z
+          var fov = camera.fov * (Math.PI / 180)
+          var planeHeight = 2 * Math.tan(fov / 2) * distance
+          var planeWidth = planeHeight * (width / height)
+          mesh.scale.set(planeWidth, planeHeight, 1)
+        }
+        var resolution = program.uniforms.iResolution.value
+        resolution[0] = gl.drawingBufferWidth
+        resolution[1] = gl.drawingBufferHeight
+      }
+
+      function queueResize () {
+        if (resizeRaf) {
+          cancelAnimationFrame(resizeRaf)
+        }
+        resizeRaf = requestAnimationFrame(function () {
+          resizeRaf = 0
+          setSize()
+        })
+      }
+
+      function animate (timestamp) {
+        frameId = requestAnimationFrame(animate)
+        if (document.hidden || !renderer || !program || !mesh || !camera) return
+        program.uniforms.iTime.value = timestamp * 0.001
+        renderer.render({ scene: mesh, camera: camera })
+      }
+
+      function cleanup () {
+        if (frameId) {
+          cancelAnimationFrame(frameId)
+          frameId = 0
+        }
+        if (resizeRaf) {
+          cancelAnimationFrame(resizeRaf)
+          resizeRaf = 0
+        }
+        if (resizeObserver) {
+          resizeObserver.disconnect()
+          resizeObserver = null
+        }
+        window.removeEventListener('resize', queueResize)
+        window.removeEventListener('beforeunload', cleanup)
+
+        if (renderer && renderer.gl) {
+          var canvas = renderer.gl.canvas
+          if (canvas && canvas.parentNode === container) {
+            container.removeChild(canvas)
+          }
+          var lose = renderer.gl.getExtension('WEBGL_lose_context')
+          if (lose && lose.loseContext) {
+            lose.loseContext()
+          }
+        }
+
+        mesh = null
+        camera = null
+        program = null
+        renderer = null
+      }
+
+      try {
+        renderer = new Renderer({
+          webgl: 1,
+          alpha: true,
+          antialias: false,
+          dpr: Math.min(window.devicePixelRatio || 1, 2)
+        })
+      } catch (error) {
+        return
+      }
+
+      var gl = renderer.gl
+      if (!gl) return
+
+      gl.clearColor(0, 0, 0, 0)
+      var canvas = gl.canvas
+      canvas.style.width = '100%'
+      canvas.style.height = '100%'
+      canvas.style.display = 'block'
+      canvas.style.position = 'absolute'
+      canvas.style.inset = '0'
+      canvas.style.zIndex = '0'
+      container.appendChild(canvas)
+
+      camera = new Camera(gl, { fov: 75 })
+      camera.position.z = 1
+
+      program = new Program(gl, {
+        vertex: vertexShader,
+        fragment: fragmentShader,
+        uniforms: {
+          iResolution: { value: new Float32Array([1, 1]) },
+          iTime: { value: 0 },
+          uTimeSpeed: { value: settings.timeSpeed },
+          uColorBalance: { value: settings.colorBalance },
+          uWarpStrength: { value: settings.warpStrength },
+          uWarpFrequency: { value: settings.warpFrequency },
+          uWarpSpeed: { value: settings.warpSpeed },
+          uWarpAmplitude: { value: settings.warpAmplitude },
+          uBlendAngle: { value: settings.blendAngle },
+          uBlendSoftness: { value: settings.blendSoftness },
+          uRotationAmount: { value: settings.rotationAmount },
+          uNoiseScale: { value: settings.noiseScale },
+          uGrainAmount: { value: settings.grainAmount },
+          uGrainScale: { value: settings.grainScale },
+          uGrainAnimated: { value: settings.grainAnimated },
+          uContrast: { value: settings.contrast },
+          uGamma: { value: settings.gamma },
+          uSaturation: { value: settings.saturation },
+          uCenterOffset: { value: new Float32Array([settings.centerX, settings.centerY]) },
+          uZoom: { value: settings.zoom },
+          uColor1: { value: new Float32Array(hexToRgb(settings.color1)) },
+          uColor2: { value: new Float32Array(hexToRgb(settings.color2)) },
+          uColor3: { value: new Float32Array(hexToRgb(settings.color3)) }
+        }
+      })
+
+      mesh = new Mesh(gl, { geometry: new Plane(gl, { width: 1, height: 1 }), program: program })
+      setSize()
+
+      window.addEventListener('resize', queueResize)
+      if (typeof window.ResizeObserver === 'function') {
+        resizeObserver = new window.ResizeObserver(queueResize)
+        resizeObserver.observe(container)
+      }
+
+      frameId = requestAnimationFrame(animate)
+      window.addEventListener('beforeunload', cleanup)
+    })()
+
+    var container = null
+
+    ;(function () {
+      var viewport = document.querySelector('#portfolio .portfolio-carousel-viewport')
+      var track = document.getElementById('portfolioCarouselTrack')
+      var prevBtn = document.getElementById('portfolioPrevBtn')
+      var nextBtn = document.getElementById('portfolioNextBtn')
+      var counter = document.getElementById('portfolioCounter')
+      if (!viewport || !track || !prevBtn || !nextBtn || !counter) return
+
+      var slides = Array.prototype.slice.call(track.querySelectorAll('.portfolio-slide'))
+      if (!slides.length) return
+
+      var currentIndex = 0
+      var maxIndex = Math.max(0, slides.length - 1)
+      var resizeRaf = 0
+      var touchStartX = 0
+      var touchStartY = 0
+      var touchStarted = false
+
+      function getTrackGap () {
+        var style = window.getComputedStyle(track)
+        var value = parseFloat(style.columnGap || style.gap || '0')
+        return isNaN(value) ? 0 : value
+      }
+
+      function updateCounter () {
+        if (!counter) return
+        counter.textContent = (currentIndex + 1) + '/' + slides.length
+      }
+
+      function renderCarousel () {
+        var first = slides[0]
+        var width = first ? first.getBoundingClientRect().width : 0
+        var gap = getTrackGap()
+        var offset = currentIndex * (width + gap)
+        track.style.transform = 'translate3d(' + (-offset) + 'px, 0, 0)'
+        if (prevBtn) {
+          prevBtn.disabled = currentIndex <= 0
+        }
+        if (nextBtn) {
+          nextBtn.disabled = currentIndex >= maxIndex
+        }
+        updateCounter()
+      }
+
+      function queueRender () {
+        if (resizeRaf) {
+          window.cancelAnimationFrame(resizeRaf)
+        }
+        resizeRaf = window.requestAnimationFrame(function () {
+          resizeRaf = 0
+          renderCarousel()
+        })
+      }
+
+      function moveTo (nextIndex) {
+        var target = Math.max(0, Math.min(maxIndex, nextIndex))
+        if (target === currentIndex) return
+        currentIndex = target
+        renderCarousel()
+      }
+
+      function moveBy (step) {
+        moveTo(currentIndex + step)
+      }
+
+      if (prevBtn) {
+        prevBtn.addEventListener('click', function (e) {
+          if (e && e.preventDefault) e.preventDefault()
+          moveBy(-1)
+        })
+      }
+
+      if (nextBtn) {
+        nextBtn.addEventListener('click', function (e) {
+          if (e && e.preventDefault) e.preventDefault()
+          moveBy(1)
+        })
+      }
+
+      viewport.addEventListener('touchstart', function (e) {
+        if (!e || !e.touches || e.touches.length !== 1) return
+        touchStarted = true
+        touchStartX = e.touches[0].clientX
+        touchStartY = e.touches[0].clientY
+      }, { passive: true })
+
+      viewport.addEventListener('touchend', function (e) {
+        if (!touchStarted || !e || !e.changedTouches || !e.changedTouches.length) {
+          touchStarted = false
+          return
+        }
+        var touch = e.changedTouches[0]
+        var deltaX = touch.clientX - touchStartX
+        var deltaY = touch.clientY - touchStartY
+        touchStarted = false
+        if (Math.abs(deltaX) < 50) return
+        if (Math.abs(deltaX) < Math.abs(deltaY) * 1.2) return
+        moveBy(deltaX < 0 ? 1 : -1)
+      }, { passive: true })
+
+      window.addEventListener('resize', function () {
+        queueRender()
+      })
+
+      window.addEventListener('portfolioCarouselRefresh', queueRender)
+      window.addEventListener('load', queueRender)
+
+      renderCarousel()
+    })()
+
+    ;(function () {
+      var STORAGE_KEY = 'resume:return-state'
+      var viewport = document.querySelector('#portfolio .portfolio-carousel-viewport')
+      var links = Array.prototype.slice.call(document.querySelectorAll('#portfolio .portfolio-slide-link'))
+      if (!links.length) return
+
+      function getCurrentPageId () {
+        var page = document.querySelector('.page.is-current')
+        if (!page || !page.id) return 'portfolio'
+        return page.id
+      }
+
+      function saveReturnState (forcePageId) {
+        var payload = {
+          pageId: forcePageId || getCurrentPageId(),
+          timestamp: Date.now()
+        }
+        if (viewport) {
+          payload.portfolioScrollLeft = Math.round(viewport.scrollLeft || 0)
+        }
+        try {
+          window.sessionStorage.setItem(STORAGE_KEY, JSON.stringify(payload))
+        } catch (error) {
+          // Ignore session storage write errors.
+        }
+      }
+
+      links.forEach(function (link) {
+        link.addEventListener('click', function () {
+          saveReturnState('portfolio')
+        })
+      })
+    })()
+
+    ;(function () {
+      var viewport = document.querySelector('#company-experience .company-carousel-viewport')
+      var track = document.getElementById('companyTimelineTrack')
+      var prevBtn = document.getElementById('companyPrevBtn')
+      var nextBtn = document.getElementById('companyNextBtn')
+      if (!viewport || !track || !prevBtn || !nextBtn) return
+
+      var cards = Array.prototype.slice.call(track.querySelectorAll('.company-timeline-item'))
+      if (!cards.length) return
+
+      var currentPage = 0
+      var stepSize = 1
+      var maxPage = 0
+      var resizeRaf = 0
+
+      function getStepSize () {
+        return 1
+      }
+
+      function getTrackGap () {
+        var style = window.getComputedStyle(track)
+        var value = parseFloat(style.columnGap || style.gap || '0')
+        return isNaN(value) ? 0 : value
+      }
+
+      function renderCarousel () {
+        var firstCard = cards[0]
+        var cardWidth = firstCard ? firstCard.getBoundingClientRect().width : 0
+        var gap = getTrackGap()
+        var firstIndex = currentPage * stepSize
+        var offset = firstIndex * (cardWidth + gap)
+        track.style.transform = 'translate3d(' + (-offset) + 'px, 0, 0)'
+        prevBtn.disabled = currentPage <= 0
+        nextBtn.disabled = currentPage >= maxPage
+      }
+
+      function recalcCarousel () {
+        stepSize = getStepSize()
+        maxPage = Math.max(0, cards.length - stepSize)
+        if (currentPage > maxPage) {
+          currentPage = maxPage
+        }
+        renderCarousel()
+      }
+
+      function movePage (step) {
+        var nextPage = currentPage + step
+        nextPage = Math.max(0, Math.min(maxPage, nextPage))
+        if (nextPage === currentPage) return
+        currentPage = nextPage
+        renderCarousel()
+      }
+
+      function resetCarousel () {
+        currentPage = 0
+        renderCarousel()
+      }
+
+      prevBtn.addEventListener('click', function (e) {
+        if (e && e.preventDefault) {
+          e.preventDefault()
+        }
+        movePage(-1)
+      })
+
+      nextBtn.addEventListener('click', function (e) {
+        if (e && e.preventDefault) {
+          e.preventDefault()
+        }
+        movePage(1)
+      })
+
+      window.addEventListener('companyCarouselReset', function () {
+        resetCarousel()
+      })
+
+      window.addEventListener('resize', function () {
+        if (resizeRaf) {
+          window.cancelAnimationFrame(resizeRaf)
+        }
+        resizeRaf = window.requestAnimationFrame(function () {
+          resizeRaf = 0
+          recalcCarousel()
+        })
+      })
+
+      recalcCarousel()
+    })()
+
+    ;(function () {
+      var resumePage = document.getElementById('resume')
+      var canvas = document.getElementById('introParticlesCanvas')
+      if (!resumePage || !canvas) return
+
+      var prefersReducedMotion = false
+      if (window.matchMedia) {
+        prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+      }
+      if (prefersReducedMotion) return
+
+      var ctx = canvas.getContext('2d')
+      if (!ctx) return
+
+      var width = 0
+      var height = 0
+      var dpr = 1
+      var particles = []
+      var particleCount = 0
+      var frameId = 0
+      var lastTimestamp = 0
+      var mouse = { x: 0, y: 0, active: false }
+      var hasCleared = false
+
+      function rand (min, max) {
+        return min + Math.random() * (max - min)
+      }
+
+      function createParticle () {
+        return {
+          x: rand(0, width),
+          y: rand(0, height),
+          vx: rand(-0.08, 0.08),
+          vy: rand(-0.08, 0.08),
+          size: rand(0.8, 2.3),
+          alpha: rand(0.22, 0.58),
+          seed: rand(0, Math.PI * 2),
+          speed: rand(0.75, 1.25),
+          pulse: rand(0, Math.PI * 2)
+        }
+      }
+
+      function rebuildParticles () {
+        particles = []
+        for (var i = 0; i < particleCount; i++) {
+          particles.push(createParticle())
+        }
+      }
+
+      function resizeCanvas () {
+        var rect = resumePage.getBoundingClientRect()
+        width = Math.max(1, Math.round(rect.width))
+        height = Math.max(1, Math.round(rect.height))
+        dpr = Math.min(2, window.devicePixelRatio || 1)
+
+        canvas.width = Math.round(width * dpr)
+        canvas.height = Math.round(height * dpr)
+        canvas.style.width = width + 'px'
+        canvas.style.height = height + 'px'
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0)
+
+        particleCount = Math.max(52, Math.min(170, Math.round((width * height) / 12000)))
+        rebuildParticles()
+      }
+
+      function keepParticleInside (particle) {
+        if (particle.x < -12) particle.x = width + 12
+        if (particle.x > width + 12) particle.x = -12
+        if (particle.y < -12) particle.y = height + 12
+        if (particle.y > height + 12) particle.y = -12
+      }
+
+      function updateParticle (particle, dt, now) {
+        var flow = Math.sin(particle.y * 0.0065 + now * 0.00035 + particle.seed) +
+          Math.cos(particle.x * 0.0085 - now * 0.00025 + particle.seed * 1.8)
+        var angle = flow * 1.45
+        var accel = 0.018 * particle.speed
+        particle.vx = (particle.vx + Math.cos(angle) * accel) * 0.985
+        particle.vy = (particle.vy + Math.sin(angle) * accel) * 0.985
+
+        if (mouse.active) {
+          var dx = particle.x - mouse.x
+          var dy = particle.y - mouse.y
+          var distSq = dx * dx + dy * dy
+          var minDist = 145
+          if (distSq > 0 && distSq < minDist * minDist) {
+            var dist = Math.sqrt(distSq)
+            var repel = (1 - dist / minDist) * 0.09
+            particle.vx += (dx / dist) * repel
+            particle.vy += (dy / dist) * repel
+          }
+        }
+
+        var scale = dt * 60
+        particle.x += particle.vx * scale
+        particle.y += particle.vy * scale
+        particle.pulse += dt * 2.2
+        keepParticleInside(particle)
+      }
+
+      function drawParticle (particle) {
+        var glow = 0.72 + Math.sin(particle.pulse) * 0.28
+        var radius = particle.size * glow
+        ctx.beginPath()
+        ctx.fillStyle = 'rgba(109, 129, 171, ' + (particle.alpha * glow).toFixed(3) + ')'
+        ctx.arc(particle.x, particle.y, radius, 0, Math.PI * 2)
+        ctx.fill()
+      }
+
+      function drawConnections () {
+        var maxDistance = 108
+        var maxDistanceSq = maxDistance * maxDistance
+        for (var i = 0; i < particles.length; i++) {
+          var a = particles[i]
+          for (var j = i + 1; j < particles.length; j++) {
+            var b = particles[j]
+            var dx = a.x - b.x
+            var dy = a.y - b.y
+            var distSq = dx * dx + dy * dy
+            if (distSq > maxDistanceSq) continue
+            var ratio = 1 - distSq / maxDistanceSq
+            var alpha = ratio * 0.08
+            if (alpha <= 0.004) continue
+            ctx.beginPath()
+            ctx.strokeStyle = 'rgba(119, 139, 184, ' + alpha.toFixed(3) + ')'
+            ctx.lineWidth = 0.8
+            ctx.moveTo(a.x, a.y)
+            ctx.lineTo(b.x, b.y)
+            ctx.stroke()
+          }
+        }
+      }
+
+      function drawBackgroundGlow () {
+        var glow = ctx.createRadialGradient(
+          width * 0.26,
+          height * 0.24,
+          0,
+          width * 0.46,
+          height * 0.52,
+          Math.max(width, height) * 0.76
+        )
+        glow.addColorStop(0, 'rgba(146, 167, 210, 0.20)')
+        glow.addColorStop(0.5, 'rgba(170, 187, 220, 0.10)')
+        glow.addColorStop(1, 'rgba(236, 239, 244, 0)')
+        ctx.fillStyle = glow
+        ctx.fillRect(0, 0, width, height)
+      }
+
+      function render (timestamp) {
+        frameId = window.requestAnimationFrame(render)
+        var isActive = resumePage.classList.contains('is-current') && !document.hidden
+        if (!isActive) {
+          if (!hasCleared) {
+            ctx.clearRect(0, 0, width, height)
+            hasCleared = true
+          }
+          return
+        }
+
+        if (!lastTimestamp) lastTimestamp = timestamp
+        var dt = Math.max(0.008, Math.min(0.033, (timestamp - lastTimestamp) / 1000))
+        lastTimestamp = timestamp
+        hasCleared = false
+
+        ctx.clearRect(0, 0, width, height)
+        drawBackgroundGlow()
+        ctx.globalCompositeOperation = 'lighter'
+        for (var i = 0; i < particles.length; i++) {
+          updateParticle(particles[i], dt, timestamp)
+          drawParticle(particles[i])
+        }
+        drawConnections()
+        ctx.globalCompositeOperation = 'source-over'
+      }
+
+      function handlePointerMove (event) {
+        var rect = resumePage.getBoundingClientRect()
+        if (!rect.width || !rect.height) return
+        mouse.active = true
+        mouse.x = event.clientX - rect.left
+        mouse.y = event.clientY - rect.top
+      }
+
+      function handlePointerLeave () {
+        mouse.active = false
+      }
+
+      function handleVisibilityChange () {
+        if (!document.hidden) {
+          lastTimestamp = performance.now()
+        }
+      }
+
+      resumePage.addEventListener('pointermove', handlePointerMove)
+      resumePage.addEventListener('pointerleave', handlePointerLeave)
+      window.addEventListener('resize', resizeCanvas)
+      document.addEventListener('visibilitychange', handleVisibilityChange)
+
+      resizeCanvas()
+      frameId = window.requestAnimationFrame(render)
+    })()
+
+    ;(function () {
+      var introDescription = document.getElementById('introDescription')
+      if (!introDescription) return
+
+      var prefersReducedMotion = false
+      if (window.matchMedia) {
+        prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+      }
+      if (prefersReducedMotion) {
+        introDescription.classList.add('is-typed')
+        return
+      }
+
+      var typingTimer = 0
+      var textSegments = []
+      var segmentIndex = 0
+      var charIndex = 0
+      var sourceNodes = Array.prototype.map.call(introDescription.childNodes, function (node) {
+        return node.cloneNode(true)
+      })
+
+      function clearTypingTimer () {
+        if (!typingTimer) return
+        window.clearTimeout(typingTimer)
+        typingTimer = 0
+      }
+
+      function cloneAsSkeleton (sourceNode, targetParent) {
+        if (!sourceNode || !targetParent) return
+
+        if (sourceNode.nodeType === window.Node.TEXT_NODE) {
+          var originalText = sourceNode.nodeValue || ''
+          var targetTextNode = document.createTextNode('')
+          targetParent.appendChild(targetTextNode)
+          if (originalText.length) {
+            textSegments.push({
+              node: targetTextNode,
+              text: originalText
+            })
+          }
+          return
+        }
+
+        if (sourceNode.nodeType !== window.Node.ELEMENT_NODE) return
+        var skeletonNode = sourceNode.cloneNode(false)
+        targetParent.appendChild(skeletonNode)
+        Array.prototype.forEach.call(sourceNode.childNodes, function (childNode) {
+          cloneAsSkeleton(childNode, skeletonNode)
+        })
+      }
+
+      function getTypeDelay (currentChar) {
+        if (/[\u3002\uff01\uff1f\uff1b\uff1a\uff0c,.!?;:]/.test(currentChar)) {
+          return 120 + Math.random() * 85
+        }
+        if (/\s/.test(currentChar)) {
+          return 18 + Math.random() * 24
+        }
+        return 26 + Math.random() * 42
+      }
+
+      function finishTyping () {
+        clearTypingTimer()
+        introDescription.classList.remove('is-typing')
+        introDescription.classList.add('is-typed')
+      }
+
+      function runTypeStep () {
+        if (segmentIndex >= textSegments.length) {
+          finishTyping()
+          return
+        }
+
+        var currentSegment = textSegments[segmentIndex]
+        if (!currentSegment) {
+          segmentIndex += 1
+          charIndex = 0
+          runTypeStep()
+          return
+        }
+
+        if (charIndex >= currentSegment.text.length) {
+          segmentIndex += 1
+          charIndex = 0
+          runTypeStep()
+          return
+        }
+
+        var currentChar = currentSegment.text.charAt(charIndex)
+        currentSegment.node.nodeValue += currentChar
+        charIndex += 1
+
+        typingTimer = window.setTimeout(runTypeStep, getTypeDelay(currentChar))
+      }
+
+      function startTyping () {
+        clearTypingTimer()
+        introDescription.classList.remove('is-typed')
+        introDescription.classList.add('is-typing')
+        introDescription.innerHTML = ''
+        textSegments = []
+        segmentIndex = 0
+        charIndex = 0
+
+        sourceNodes.forEach(function (node) {
+          cloneAsSkeleton(node, introDescription)
+        })
+
+        if (!textSegments.length) {
+          finishTyping()
+          return
+        }
+
+        runTypeStep()
+      }
+
+      window.addEventListener('resumeTypingStart', function () {
+        startTyping()
+      })
+    })()
+
+    ;(function () {
+      var pages = Array.prototype.slice.call(document.querySelectorAll('.page'))
+      var navLinks = Array.prototype.slice.call(document.querySelectorAll('.intro-nav-link[data-section]'))
+      var hashAnchors = Array.prototype.slice.call(document.querySelectorAll('a[href^="#"]'))
+      var screenRailNav = document.getElementById('screenRailNav')
+      if (!pages.length) return
+
+      var transitionLock = false
+      var transitionDuration = 280
+      var currentIndex = 0
+      var entryHookTimer = 0
+      var screenRailButtons = []
+      var screenRailTicks = []
+      var screenRailTicksLayer = null
+      var screenRailSubTicks = []
+      var screenRailSubTicksLayer = null
+      var screenRailTrack = null
+      var screenRailScrollRaf = 0
+      var screenRailSubTicksPerGap = 4
+      var swipeStartX = 0
+      var swipeStartY = 0
+      var swipeStartTime = 0
+      var swipeBlocked = false
+      var RETURN_STATE_KEY = 'resume:return-state'
+      var initialReturnState = consumeReturnState()
+
+      function consumeReturnState () {
+        try {
+          var raw = window.sessionStorage.getItem(RETURN_STATE_KEY)
+          if (!raw) return null
+          window.sessionStorage.removeItem(RETURN_STATE_KEY)
+          var parsed = JSON.parse(raw)
+          if (!parsed || typeof parsed !== 'object') return null
+          if (!parsed.pageId || typeof parsed.pageId !== 'string') return null
+          if (parsed.timestamp && Date.now() - parsed.timestamp > 30 * 60 * 1000) {
+            return null
+          }
+          return parsed
+        } catch (error) {
+          return null
+        }
+      }
+
+      function restorePortfolioScroll (state) {
+        if (!state || typeof state.portfolioScrollLeft !== 'number') return
+        var viewport = document.querySelector('#portfolio .portfolio-carousel-viewport')
+        if (!viewport) return
+        var target = Math.max(0, Math.round(state.portfolioScrollLeft))
+        var apply = function () {
+          viewport.scrollLeft = target
+        }
+        apply()
+        window.requestAnimationFrame(apply)
+        window.setTimeout(apply, 80)
+      }
+
+      function getPageIndexById (id) {
+        if (!id) return -1
+        return pages.findIndex(function (page) {
+          return page.id === id
+        })
+      }
+
+      function resetCompanyCarousel () {
+        window.dispatchEvent(new Event('companyCarouselReset'))
+      }
+
+      function refreshPortfolioCarousel () {
+        window.dispatchEvent(new Event('portfolioCarouselRefresh'))
+      }
+
+      function triggerResumeTyping () {
+        window.dispatchEvent(new Event('resumeTypingStart'))
+      }
+
+      function clearMotionClasses (page) {
+        if (!page) return
+        page.classList.remove('is-entering')
+        page.classList.remove('is-exiting')
+        page.classList.remove('from-next')
+        page.classList.remove('from-prev')
+        page.classList.remove('to-next')
+        page.classList.remove('to-prev')
+      }
+
+      function getRailLabel (page, index) {
+        if (!page) return '第' + (index + 1) + '屏'
+        return page.getAttribute('data-rail-label') || page.id || ('第' + (index + 1) + '屏')
+      }
+
+      function ensureScreenRailSubTickCount (count) {
+        if (!screenRailSubTicksLayer) return
+        var safeCount = Math.max(0, count)
+        while (screenRailSubTicks.length < safeCount) {
+          var subTick = document.createElement('span')
+          subTick.className = 'screen-rail-subtick'
+          subTick.setAttribute('aria-hidden', 'true')
+          screenRailSubTicksLayer.appendChild(subTick)
+          screenRailSubTicks.push(subTick)
+        }
+        while (screenRailSubTicks.length > safeCount) {
+          var removed = screenRailSubTicks.pop()
+          if (removed && removed.parentNode) {
+            removed.parentNode.removeChild(removed)
+          }
+        }
+      }
+
+      function syncScreenRailTickPositions () {
+        if (!screenRailButtons.length) return
+        var centers = screenRailButtons.map(function (btn) {
+          return btn.offsetTop + btn.offsetHeight * 0.5
+        })
+        var trackHeight = screenRailTrack ? screenRailTrack.clientHeight : 0
+
+        screenRailTicks.forEach(function (tick, index) {
+          if (!tick) return
+          tick.style.top = centers[index] + 'px'
+        })
+
+        var subTickIndex = 0
+        var total = centers.length
+        var extraFill = Math.max(trackHeight, 0)
+
+        if (total === 1) {
+          var fallbackStep = Math.max(screenRailButtons[0].offsetHeight * 0.6, 18)
+          var beforeCountSingle = Math.max(1, Math.ceil((centers[0] + extraFill) / fallbackStep))
+          var afterCountSingle = Math.max(1, Math.ceil((Math.max(trackHeight - centers[0], 0) + extraFill) / fallbackStep))
+          ensureScreenRailSubTickCount(beforeCountSingle + afterCountSingle)
+          for (var singleBefore = beforeCountSingle; singleBefore >= 1; singleBefore--) {
+            var singleBeforeTick = screenRailSubTicks[subTickIndex++]
+            if (singleBeforeTick) {
+              singleBeforeTick.style.top = (centers[0] - fallbackStep * singleBefore) + 'px'
+            }
+          }
+          for (var singleAfter = 1; singleAfter <= afterCountSingle; singleAfter++) {
+            var singleAfterTick = screenRailSubTicks[subTickIndex++]
+            if (singleAfterTick) {
+              singleAfterTick.style.top = (centers[0] + fallbackStep * singleAfter) + 'px'
+            }
+          }
+          return
+        }
+
+        var firstStep = (centers[1] - centers[0]) / (screenRailSubTicksPerGap + 1)
+        var lastStep = (centers[total - 1] - centers[total - 2]) / (screenRailSubTicksPerGap + 1)
+        var beforeCount = firstStep > 0
+          ? Math.max(1, Math.ceil((centers[0] + extraFill) / firstStep))
+          : 1
+        var afterCount = lastStep > 0
+          ? Math.max(1, Math.ceil((Math.max(trackHeight - centers[total - 1], 0) + extraFill) / lastStep))
+          : 1
+        var betweenCount = (total - 1) * screenRailSubTicksPerGap
+        ensureScreenRailSubTickCount(beforeCount + betweenCount + afterCount)
+
+        for (var beforeIndex = beforeCount; beforeIndex >= 1; beforeIndex--) {
+          var beforeTick = screenRailSubTicks[subTickIndex++]
+          if (beforeTick) {
+            beforeTick.style.top = (centers[0] - firstStep * beforeIndex) + 'px'
+          }
+        }
+
+        for (var i = 0; i < total - 1; i++) {
+          var start = centers[i]
+          var end = centers[i + 1]
+          var step = (end - start) / (screenRailSubTicksPerGap + 1)
+          for (var gapIndex = 1; gapIndex <= screenRailSubTicksPerGap; gapIndex++) {
+            var gapTick = screenRailSubTicks[subTickIndex++]
+            if (gapTick) {
+              gapTick.style.top = (start + step * gapIndex) + 'px'
+            }
+          }
+        }
+
+        for (var afterIndex = 1; afterIndex <= afterCount; afterIndex++) {
+          var afterTick = screenRailSubTicks[subTickIndex++]
+          if (afterTick) {
+            afterTick.style.top = (centers[total - 1] + lastStep * afterIndex) + 'px'
+          }
+        }
+      }
+
+      function syncScreenRailScroll (index, instant) {
+        if (!screenRailNav || !screenRailTrack || !screenRailButtons.length) return
+        var safeIndex = Math.max(0, Math.min(screenRailButtons.length - 1, index))
+        var targetBtn = screenRailButtons[safeIndex]
+        if (!targetBtn) return
+
+        syncScreenRailTickPositions()
+
+        var btnCenter = targetBtn.offsetTop + targetBtn.offsetHeight * 0.5
+        var trackCenter = screenRailTrack.clientHeight * 0.5
+        var offsetY = trackCenter - btnCenter
+
+        if (instant) {
+          screenRailTrack.classList.add('is-instant')
+        } else {
+          screenRailTrack.classList.remove('is-instant')
+        }
+
+        screenRailTrack.style.transform = 'translateY(' + offsetY + 'px)'
+      }
+
+      function scheduleScreenRailScroll (index, instant) {
+        if (screenRailScrollRaf) {
+          window.cancelAnimationFrame(screenRailScrollRaf)
+          screenRailScrollRaf = 0
+        }
+        screenRailScrollRaf = window.requestAnimationFrame(function () {
+          screenRailScrollRaf = 0
+          syncScreenRailScroll(index, instant)
+        })
+      }
+
+      function updateScreenRailActive (index, instant) {
+        if (!screenRailButtons.length) return
+        var safeIndex = Math.max(0, Math.min(screenRailButtons.length - 1, index))
+
+        screenRailButtons.forEach(function (btn, btnIndex) {
+          if (btnIndex === safeIndex) {
+            btn.classList.add('is-active')
+          } else {
+            btn.classList.remove('is-active')
+          }
+        })
+        screenRailTicks.forEach(function (tick, tickIndex) {
+          if (!tick) return
+          if (tickIndex === safeIndex) {
+            tick.classList.add('is-active')
+          } else {
+            tick.classList.remove('is-active')
+          }
+        })
+
+        scheduleScreenRailScroll(safeIndex, !!instant)
+      }
+
+      function buildScreenRail () {
+        if (!screenRailNav) return
+        if (screenRailScrollRaf) {
+          window.cancelAnimationFrame(screenRailScrollRaf)
+          screenRailScrollRaf = 0
+        }
+
+        screenRailNav.innerHTML = ''
+        screenRailButtons = []
+        screenRailTicks = []
+        screenRailSubTicks = []
+        screenRailTrack = document.createElement('div')
+        screenRailTicksLayer = document.createElement('div')
+        screenRailSubTicksLayer = document.createElement('div')
+        screenRailTrack.className = 'screen-rail-track'
+        screenRailTicksLayer.className = 'screen-rail-ticks'
+        screenRailSubTicksLayer.className = 'screen-rail-subticks'
+        screenRailNav.appendChild(screenRailTrack)
+        screenRailTrack.appendChild(screenRailSubTicksLayer)
+        screenRailTrack.appendChild(screenRailTicksLayer)
+
+        pages.forEach(function (page, index) {
+          var btn = document.createElement('button')
+          var labelText = getRailLabel(page, index)
+          var label = document.createElement('span')
+          var tick = document.createElement('span')
+
+          btn.type = 'button'
+          btn.className = 'screen-rail-btn'
+          btn.setAttribute('aria-label', '定位到' + labelText)
+          tick.className = 'screen-rail-tick'
+          tick.setAttribute('aria-hidden', 'true')
+
+          label.className = 'screen-rail-label'
+          label.textContent = labelText
+
+          btn.appendChild(label)
+          btn.addEventListener('click', function (e) {
+            if (e && e.preventDefault) {
+              e.preventDefault()
+            }
+            if (transitionLock) return
+            jumpToIndex(index)
+          })
+
+          screenRailTicksLayer.appendChild(tick)
+          screenRailTrack.appendChild(btn)
+          screenRailButtons.push(btn)
+          screenRailTicks.push(tick)
+        })
+
+        updateScreenRailActive(currentIndex, true)
+      }
+
+      function updateNavActive (sectionId) {
+        var normalizedSectionId = sectionId
+        if (
+          sectionId === 'company-experience' ||
+          sectionId === 'project-experience' ||
+          sectionId === 'education-experience'
+        ) {
+          normalizedSectionId = 'resume'
+        }
+        if (!navLinks.length || !sectionId) return
+        var activeAssigned = false
+        navLinks.forEach(function (link) {
+          var isMatch = link.getAttribute('data-section') === normalizedSectionId
+          if (isMatch && !activeAssigned) {
+            link.classList.add('is-active')
+            activeAssigned = true
+          } else {
+            link.classList.remove('is-active')
+          }
+        })
+      }
+
+      function triggerSectionEnter (sectionId, options) {
+        if (entryHookTimer) {
+          window.clearTimeout(entryHookTimer)
+          entryHookTimer = 0
+        }
+
+        if (!container) return
+        if (sectionId !== 'portfolio') {
+          if (typeof container.photo3DSetActive === 'function') {
+            container.photo3DSetActive(false)
+          }
+          if (typeof container.photo3DStopEntry === 'function') {
+            container.photo3DStopEntry()
+          }
+          return
+        }
+        if (typeof container.photo3DSetActive === 'function') {
+          container.photo3DSetActive(true)
+        }
+        if (typeof container.photo3DSetQuickNavActive === 'function') {
+          var activeIndex = 0
+          if (typeof container.photo3DGetActiveIndex === 'function') {
+            activeIndex = container.photo3DGetActiveIndex()
+          }
+          container.photo3DSetQuickNavActive(activeIndex, { restart: true })
+        }
+        if (typeof container.photo3DEnter !== 'function') return
+
+        var opts = options || {}
+        var delay = typeof opts.delay === 'number' ? Math.max(0, opts.delay) : 0
+        if (!delay) {
+          container.photo3DEnter()
+          return
+        }
+
+        entryHookTimer = window.setTimeout(function () {
+          entryHookTimer = 0
+          container.photo3DEnter()
+        }, delay)
+      }
+
+      function applyPage (index, options) {
+        var opts = options || {}
+        if (index < 0 || index >= pages.length) return
+        currentIndex = index
+
+        pages.forEach(function (page, pageIndex) {
+          clearMotionClasses(page)
+          if (pageIndex === currentIndex) {
+            page.classList.add('is-current')
+          } else {
+            page.classList.remove('is-current')
+          }
+        })
+
+        var activePage = pages[currentIndex]
+        if (!activePage) return
+        if (activePage.id === 'company-experience') {
+          resetCompanyCarousel()
+        } else if (activePage.id === 'resume') {
+          triggerResumeTyping()
+        } else if (activePage.id === 'portfolio') {
+          refreshPortfolioCarousel()
+        }
+
+        updateNavActive(activePage.id)
+        updateScreenRailActive(currentIndex, !!opts.instantRail)
+        if (opts.triggerEnter) {
+          triggerSectionEnter(activePage.id, { delay: opts.enterDelay || 0 })
+        }
+
+        if (!opts.skipHash && activePage.id) {
+          if (window.history && window.history.replaceState) {
+            window.history.replaceState(null, '', '#' + activePage.id)
+          } else {
+            window.location.hash = activePage.id
+          }
+        }
+      }
+
+      function animateToIndex (targetIndex, direction, options) {
+        var opts = options || {}
+        if (targetIndex < 0 || targetIndex >= pages.length) return
+        if (targetIndex === currentIndex) {
+          applyPage(targetIndex, opts)
+          return
+        }
+
+        var currentPage = pages[currentIndex]
+        var nextPage = pages[targetIndex]
+        if (!currentPage || !nextPage) {
+          applyPage(targetIndex, opts)
+          return
+        }
+
+        transitionLock = true
+
+        var enterClass = direction >= 0 ? 'from-next' : 'from-prev'
+        var exitClass = direction >= 0 ? 'to-next' : 'to-prev'
+
+        clearMotionClasses(currentPage)
+        clearMotionClasses(nextPage)
+
+        nextPage.classList.remove('is-current')
+        nextPage.classList.add('is-entering')
+        nextPage.classList.add(enterClass)
+
+        currentPage.classList.add('is-current')
+        currentPage.classList.add('is-exiting')
+        currentPage.classList.add(exitClass)
+
+        // Force style flush so next class changes transition with easing.
+        void nextPage.offsetWidth
+
+        nextPage.classList.add('is-current')
+        currentPage.classList.remove('is-current')
+
+        currentIndex = targetIndex
+        if (nextPage.id === 'company-experience') {
+          resetCompanyCarousel()
+        } else if (nextPage.id === 'resume') {
+          triggerResumeTyping()
+        } else if (nextPage.id === 'portfolio') {
+          refreshPortfolioCarousel()
+        }
+        updateNavActive(nextPage.id)
+        updateScreenRailActive(currentIndex, false)
+
+        if (!opts.skipHash && nextPage.id) {
+          if (window.history && window.history.replaceState) {
+            window.history.replaceState(null, '', '#' + nextPage.id)
+          } else {
+            window.location.hash = nextPage.id
+          }
+        }
+
+        triggerSectionEnter(nextPage.id, { delay: 0 })
+
+        window.setTimeout(function () {
+          clearMotionClasses(currentPage)
+          clearMotionClasses(nextPage)
+          transitionLock = false
+        }, transitionDuration)
+      }
+
+      function switchPage (direction) {
+        if (transitionLock) return
+        if (!pages.length) return
+        var dir = direction > 0 ? 1 : -1
+        var target = currentIndex + dir
+        if (target < 0 || target >= pages.length) return
+        animateToIndex(target, dir)
+      }
+
+      function jumpToIndex (index) {
+        if (index < 0 || index >= pages.length) return
+        if (index === currentIndex) {
+          applyPage(index)
+          return
+        }
+        animateToIndex(index, index > currentIndex ? 1 : -1)
+      }
+
+      function shouldBlockTouchSwipe (target) {
+        if (!target || typeof target.closest !== 'function') return false
+        return !!target.closest(
+          '.company-timeline-item, .company-carousel-controls, .intro-nav, .intro-download-btn'
+        )
+      }
+
+      var hashId = (window.location.hash || '').replace(/^#/, '')
+      if (!hashId && initialReturnState && initialReturnState.pageId) {
+        hashId = initialReturnState.pageId
+      }
+      var hashIndex = getPageIndexById(hashId)
+      var initialIndex = hashIndex >= 0
+        ? hashIndex
+        : Math.max(0, pages.findIndex(function (page) { return page.classList.contains('is-current') }))
+      buildScreenRail()
+      applyPage(initialIndex, { skipHash: true, triggerEnter: true, enterDelay: 60, instantRail: true })
+      if (pages[initialIndex] && pages[initialIndex].id === 'portfolio') {
+        restorePortfolioScroll(initialReturnState)
+      }
+
+      window.addEventListener('wheel', function (e) {
+        if (e && e.ctrlKey) return
+        var delta = e && typeof e.deltaY === 'number' ? e.deltaY : 0
+        if (e && e.preventDefault) {
+          e.preventDefault()
+        }
+        if (Math.abs(delta) < 8) return
+        switchPage(delta > 0 ? 1 : -1)
+      }, { passive: false })
+
+      window.addEventListener('keydown', function (e) {
+        if (!e) return
+        var target = e.target
+        if (target && (target.tagName === 'INPUT' || target.tagName === 'TEXTAREA' || target.isContentEditable)) return
+
+        if (e.key === 'ArrowDown' || e.key === 'PageDown' || e.key === ' ') {
+          e.preventDefault()
+          switchPage(1)
+        } else if (e.key === 'ArrowUp' || e.key === 'PageUp') {
+          e.preventDefault()
+          switchPage(-1)
+        } else if (e.key === 'Home') {
+          e.preventDefault()
+          jumpToIndex(0)
+        } else if (e.key === 'End') {
+          e.preventDefault()
+          jumpToIndex(pages.length - 1)
+        }
+      })
+
+      window.addEventListener('resize', function () {
+        updateScreenRailActive(currentIndex, true)
+      })
+
+      window.addEventListener('touchstart', function (e) {
+        if (!e || !e.touches || e.touches.length !== 1) return
+        swipeBlocked = shouldBlockTouchSwipe(e.target)
+        if (swipeBlocked) return
+        swipeStartX = e.touches[0].clientX
+        swipeStartY = e.touches[0].clientY
+        swipeStartTime = Date.now()
+      }, { passive: true })
+
+      window.addEventListener('touchend', function (e) {
+        if (swipeBlocked || transitionLock) {
+          swipeBlocked = false
+          return
+        }
+        if (!e || !e.changedTouches || !e.changedTouches.length) return
+        var touch = e.changedTouches[0]
+        var deltaX = touch.clientX - swipeStartX
+        var deltaY = touch.clientY - swipeStartY
+        var elapsed = Date.now() - swipeStartTime
+        swipeBlocked = false
+
+        if (elapsed > 760) return
+        if (Math.abs(deltaY) < 56) return
+        if (Math.abs(deltaY) < Math.abs(deltaX) * 1.2) return
+
+        switchPage(deltaY < 0 ? 1 : -1)
+      }, { passive: true })
+
+      window.addEventListener('touchcancel', function () {
+        swipeBlocked = false
+      }, { passive: true })
+
+      hashAnchors.forEach(function (anchor) {
+        var href = anchor.getAttribute('href') || ''
+        if (href.length <= 1) return
+        var sectionId = href.slice(1)
+        var targetIndex = getPageIndexById(sectionId)
+        if (targetIndex < 0) return
+        anchor.addEventListener('click', function (e) {
+          if (e && e.preventDefault) {
+            e.preventDefault()
+          }
+          jumpToIndex(targetIndex)
+        })
+      })
+    })()
+  </script>
+</body>
+</html>
